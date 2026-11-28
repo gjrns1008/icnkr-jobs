@@ -33,6 +33,7 @@ def render(rows):
     btns=''.join(f'<button data-f="{e(n)}">{e(n)} <b>{k}</b></button>' for n,k in cc.most_common())
     now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).strftime('%Y-%m-%d %H:%M')+' KST'
     return f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7665943709351341" crossorigin="anonymous"></script>
 <title>奋斗在韩国 구인 공고</title><style>
 body{{font:14px/1.5 -apple-system,"Apple SD Gothic Neo",sans-serif;margin:24px auto;max-width:1000px;padding:0 16px;color:#222}}
 h1{{font-size:20px}} .sum{{color:#666}} button{{margin:2px;padding:4px 10px;border:1px solid #ccc;background:#fff;border-radius:14px;cursor:pointer}}
